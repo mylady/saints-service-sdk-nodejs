@@ -255,7 +255,7 @@ export default class IdentityAPI {
         })
     }
 
-    async login(uname, pwd) {
+    async login(uname, pwd, ip) {
         await this.getAccessToken();
         return await got(`${IdentityAPI.url}/auth/login`, {
             method: 'POST',
@@ -267,7 +267,8 @@ export default class IdentityAPI {
             },
             json: {
                 user_name: uname,
-                user_pwd: pwd
+                user_pwd: pwd,
+                client_ip: ip
             },
             resolveBodyOnly: true,
             responseType: 'json',

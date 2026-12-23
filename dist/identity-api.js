@@ -517,7 +517,7 @@ var IdentityAPI = exports["default"] = /*#__PURE__*/function () {
   }, {
     key: "login",
     value: function () {
-      var _login = (0, _asyncToGenerator2["default"])(/*#__PURE__*/_regenerator["default"].mark(function _callee12(uname, pwd) {
+      var _login = (0, _asyncToGenerator2["default"])(/*#__PURE__*/_regenerator["default"].mark(function _callee12(uname, pwd, ip) {
         return _regenerator["default"].wrap(function (_context12) {
           while (1) switch (_context12.prev = _context12.next) {
             case 0:
@@ -535,7 +535,8 @@ var IdentityAPI = exports["default"] = /*#__PURE__*/function () {
                 },
                 json: {
                   user_name: uname,
-                  user_pwd: pwd
+                  user_pwd: pwd,
+                  client_ip: ip
                 },
                 resolveBodyOnly: true,
                 responseType: 'json',
@@ -549,7 +550,7 @@ var IdentityAPI = exports["default"] = /*#__PURE__*/function () {
           }
         }, _callee12, this);
       }));
-      function login(_x14, _x15) {
+      function login(_x14, _x15, _x16) {
         return _login.apply(this, arguments);
       }
       return login;
@@ -588,7 +589,7 @@ var IdentityAPI = exports["default"] = /*#__PURE__*/function () {
           }
         }, _callee13, this);
       }));
-      function login2(_x16) {
+      function login2(_x17) {
         return _login2.apply(this, arguments);
       }
       return login2;
@@ -627,7 +628,7 @@ var IdentityAPI = exports["default"] = /*#__PURE__*/function () {
           }
         }, _callee14, this);
       }));
-      function login3(_x17) {
+      function login3(_x18) {
         return _login3.apply(this, arguments);
       }
       return login3;
@@ -666,7 +667,7 @@ var IdentityAPI = exports["default"] = /*#__PURE__*/function () {
           }
         }, _callee15, this);
       }));
-      function login4(_x18) {
+      function login4(_x19) {
         return _login4.apply(this, arguments);
       }
       return login4;
@@ -705,7 +706,7 @@ var IdentityAPI = exports["default"] = /*#__PURE__*/function () {
           }
         }, _callee16, this);
       }));
-      function logout(_x19) {
+      function logout(_x20) {
         return _logout.apply(this, arguments);
       }
       return logout;
@@ -742,7 +743,7 @@ var IdentityAPI = exports["default"] = /*#__PURE__*/function () {
           }
         }, _callee17, this);
       }));
-      function createFingerPrint(_x20) {
+      function createFingerPrint(_x21) {
         return _createFingerPrint.apply(this, arguments);
       }
       return createFingerPrint;
@@ -779,7 +780,7 @@ var IdentityAPI = exports["default"] = /*#__PURE__*/function () {
           }
         }, _callee18, this);
       }));
-      function getFingerPrints(_x21) {
+      function getFingerPrints(_x22) {
         return _getFingerPrints.apply(this, arguments);
       }
       return getFingerPrints;
@@ -818,7 +819,7 @@ var IdentityAPI = exports["default"] = /*#__PURE__*/function () {
           }
         }, _callee19, this);
       }));
-      function checkAccount(_x22) {
+      function checkAccount(_x23) {
         return _checkAccount.apply(this, arguments);
       }
       return checkAccount;
@@ -857,7 +858,7 @@ var IdentityAPI = exports["default"] = /*#__PURE__*/function () {
           }
         }, _callee20, this);
       }));
-      function checkMobile(_x23) {
+      function checkMobile(_x24) {
         return _checkMobile.apply(this, arguments);
       }
       return checkMobile;
@@ -896,7 +897,7 @@ var IdentityAPI = exports["default"] = /*#__PURE__*/function () {
           }
         }, _callee21, this);
       }));
-      function checkEmail(_x24) {
+      function checkEmail(_x25) {
         return _checkEmail.apply(this, arguments);
       }
       return checkEmail;
@@ -935,7 +936,7 @@ var IdentityAPI = exports["default"] = /*#__PURE__*/function () {
           }
         }, _callee22, this);
       }));
-      function checkIDNumber(_x25) {
+      function checkIDNumber(_x26) {
         return _checkIDNumber.apply(this, arguments);
       }
       return checkIDNumber;
@@ -972,7 +973,7 @@ var IdentityAPI = exports["default"] = /*#__PURE__*/function () {
           }
         }, _callee23, this);
       }));
-      function self(_x26) {
+      function self(_x27) {
         return _self.apply(this, arguments);
       }
       return self;
@@ -1010,7 +1011,7 @@ var IdentityAPI = exports["default"] = /*#__PURE__*/function () {
           }
         }, _callee24, this);
       }));
-      function updateSelf(_x27, _x28) {
+      function updateSelf(_x28, _x29) {
         return _updateSelf.apply(this, arguments);
       }
       return updateSelf;
@@ -1051,7 +1052,7 @@ var IdentityAPI = exports["default"] = /*#__PURE__*/function () {
           }
         }, _callee25, this);
       }));
-      function passwordSelf(_x29, _x30, _x31) {
+      function passwordSelf(_x30, _x31, _x32) {
         return _passwordSelf.apply(this, arguments);
       }
       return passwordSelf;
